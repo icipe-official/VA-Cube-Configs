@@ -214,6 +214,12 @@ deployments:
       TILESERVER_DATA_FOLDER: /data/
       FULL_OCCURRENCE_DATA_FOLDER: /occurrence_data
       OCC_GEO_JOB_DIR: /usr/src/OccurrenceGeoJob # embedded in the api image; spawned on demand to regenerate the full occurrence data
+      # Generation-procedure version of the embedded OccurrenceGeoJob. CI bumps
+      # this (commit SHA, like image tags) only when src/OccurrenceGeoJob changes.
+      # The API compares it with the generatorVersion stamp in
+      # generation-ledger.json and regenerates the full occurrence data on
+      # mismatch. Empty = check skipped.
+      OCC_GEO_JOB_VERSION: ""
       SENT_EMAIL_FOLDER: ""
       TEMP_DIR: ""
       ANALYTICS_ADMIN_PASSWORD: ""

@@ -335,7 +335,14 @@ spec:
               value: {{ .Values.deployments.api.env.FULL_OCCURRENCE_DATA_FOLDER | quote }}
             - name: OCC_GEO_JOB_DIR
               value: {{ .Values.deployments.api.env.OCC_GEO_JOB_DIR | default "/usr/src/OccurrenceGeoJob" | quote }}
-            
+            # Generation-procedure version of the embedded OccurrenceGeoJob.
+            # CI bumps this (commit SHA, like image tags) only when
+            # src/OccurrenceGeoJob changes. The API compares it against the
+            # generatorVersion stamp in generation-ledger.json and regenerates
+            # the full occurrence data when they differ. Empty = check skipped.
+            - name: OCC_GEO_JOB_VERSION
+              value: {{ .Values.deployments.api.env.OCC_GEO_JOB_VERSION | default "" | quote }}
+
             # PostgreSQL Connection - from secret or value
             - name: POSTGRES_DB
               {{- if .Values.deployments.api.env.POSTGRES_DB }}
