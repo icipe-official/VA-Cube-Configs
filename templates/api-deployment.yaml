@@ -281,6 +281,16 @@ spec:
                   key: EMAIL_SECURE_UAT
               {{- end }}
             
+            - name: EMAIL_CC
+              {{- if .Values.deployments.api.env.EMAIL_CC }}
+              value: {{ .Values.deployments.api.env.EMAIL_CC | quote }}
+              {{- else }}
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.global.secrets.name }}
+                  key: EMAIL_CC_UAT
+              {{- end }}
+
             # File Storage Type - from secret or value
             - name: FILE_STORAGE_TYPE
               {{- if .Values.deployments.api.env.FILE_STORAGE_TYPE }}

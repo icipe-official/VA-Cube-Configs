@@ -238,6 +238,7 @@ deployments:
       DOI_ENVIRONMENT: ""
       DOI_PUBLISHER: ""
       DOI_RESOLVER_BASE_URL: ""
+      EMAIL_CC: ""
       EMAIL_FROM: ""
       EMAIL_HOST: ""
       EMAIL_PASSWORD: ""

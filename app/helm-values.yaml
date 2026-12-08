@@ -239,6 +239,7 @@ deployments:
       DOI_PUBLISHER: ""
       DOI_RESOLVER_BASE_URL: ""
       # Email
+      EMAIL_CC: ""
       EMAIL_FROM: ""
       EMAIL_HOST: ""
       EMAIL_PASSWORD: ""
