@@ -332,7 +332,7 @@ deployments:
 images:
   api:
     repository: ghcr.io/icipe-official/api
-    tag: "production-64dd857b" # Should be updated to production tag
+    tag: "production-9f496cf9" # Should be updated to production tag
   dbMigrations:
     repository: ghcr.io/icipe-official/db-migrations
     tag: latest
@@ -347,7 +347,7 @@ images:
     tag: 070e96a5
   ui:
     repository: ghcr.io/icipe-official/ui
-    tag: "production-e81417b4" # Should be updated to production tag
+    tag: "production-9f496cf9" # Should be updated to production tag
   umami:
     repository: ghcr.io/icipe-official/docker-umami
     tag: production-8a96647b
