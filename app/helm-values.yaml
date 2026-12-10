@@ -370,7 +370,7 @@ images:
     tag: 070e96a5
   ui:
     repository: ghcr.io/icipe-official/ui
-    tag: "test-96c7982c"
+    tag: "test-34baa0dc"
   umami:
     repository: ghcr.io/icipe-official/docker-umami
     tag: test-c68d87ce
