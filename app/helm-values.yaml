@@ -355,7 +355,7 @@ deployments:
 images:
   api:
     repository: ghcr.io/icipe-official/api
-    tag: "test-793dee10"
+    tag: "test-96c7982c"
   dbMigrations:
     repository: ghcr.io/icipe-official/db-migrations
     tag: latest
@@ -370,7 +370,7 @@ images:
     tag: 070e96a5
   ui:
     repository: ghcr.io/icipe-official/ui
-    tag: "test-793dee10"
+    tag: "test-96c7982c"
   umami:
     repository: ghcr.io/icipe-official/docker-umami
     tag: test-c68d87ce
