@@ -209,7 +209,7 @@ deployments:
       OCC_GEO_JOB_DIR: /usr/src/OccurrenceGeoJob # embedded in the api image; spawned on demand to regenerate the full occurrence data
       # Generation-procedure version of the embedded OccurrenceGeoJob; CI bumps
       # it only when src/OccurrenceGeoJob changes. Empty = staleness check skipped.
-      OCC_GEO_JOB_VERSION: ""
+      OCC_GEO_JOB_VERSION: "production-4d6f692c"
       SENT_EMAIL_FOLDER: ""
       TEMP_DIR: ""
       ANALYTICS_ADMIN_PASSWORD: ""
@@ -332,7 +332,7 @@ deployments:
 images:
   api:
     repository: ghcr.io/icipe-official/api
-    tag: "production-4303aab0" # Should be updated to production tag
+    tag: "production-4d6f692c" # Should be updated to production tag
   dbMigrations:
     repository: ghcr.io/icipe-official/db-migrations
     tag: latest
