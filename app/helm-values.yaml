@@ -355,7 +355,7 @@ deployments:
 images:
   api:
     repository: ghcr.io/icipe-official/api
-    tag: "test-870f16ce"
+    tag: "test-2acf2210"
   dbMigrations:
     repository: ghcr.io/icipe-official/db-migrations
     tag: latest
@@ -364,7 +364,7 @@ images:
     tag: test-6d9f302a
   ingestionapi:
     repository: ghcr.io/icipe-official/ingestionapi
-    tag: "test-b2d66210"
+    tag: "test-2acf2210"
   tileserver:
     repository: ghcr.io/icipe-official/tileserver
     tag: 070e96a5
