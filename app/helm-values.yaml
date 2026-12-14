@@ -361,7 +361,7 @@ images:
     tag: latest
   help:
     repository: ghcr.io/icipe-official/help
-    tag: test-6d9f302a
+    tag: test-afc78082
   ingestionapi:
     repository: ghcr.io/icipe-official/ingestionapi
     tag: "test-2acf2210"
