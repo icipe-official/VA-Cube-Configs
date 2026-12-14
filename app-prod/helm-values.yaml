@@ -347,7 +347,7 @@ images:
     tag: 070e96a5
   ui:
     repository: ghcr.io/icipe-official/ui
-    tag: "production-027b07db" # Should be updated to production tag
+    tag: "production-19e5960d" # Should be updated to production tag
   umami:
     repository: ghcr.io/icipe-official/docker-umami
     tag: production-8a96647b
