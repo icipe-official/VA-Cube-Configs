@@ -27,5 +27,5 @@ spec:
       timeouts:
         # Long-running API calls (e.g. dataset deletion) need a high ceiling;
         # 300s caused HTTP 504 on large deletes.
-        request: 3600s
-        backendRequest: 3600s
+        request: 10800s
+        backendRequest: 10800s
