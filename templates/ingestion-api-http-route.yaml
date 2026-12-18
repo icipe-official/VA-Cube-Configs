@@ -24,3 +24,7 @@ spec:
       backendRefs:
         - name: {{ .Values.ingress.routes.ingestion.backend.service }}
           port: {{ .Values.ingress.routes.ingestion.backend.port }}
+      timeouts:
+        # Explicit 1h ceiling for long uploads/ingestion calls (same as the api route).
+        request: 3600s
+        backendRequest: 3600s
