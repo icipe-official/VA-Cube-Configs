@@ -341,7 +341,7 @@ images:
     tag: production-31c96610
   ingestionapi:
     repository: ghcr.io/icipe-official/ingestionapi
-    tag: "production-31c96610" # Should be updated to production tag
+    tag: "production-7a84f7c2" # Should be updated to production tag
   tileserver:
     repository: ghcr.io/icipe-official/tileserver
     tag: 070e96a5
