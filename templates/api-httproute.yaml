@@ -25,5 +25,7 @@ spec:
         - name: {{ .Values.ingress.routes.api.backend.service }}
           port: {{ .Values.ingress.routes.api.backend.port }}
       timeouts:
-        request: 300s
-        backendRequest: 300s
+        # Long-running API calls (e.g. dataset deletion) need a high ceiling;
+        # 300s caused HTTP 504 on large deletes.
+        request: 3600s
+        backendRequest: 3600s
