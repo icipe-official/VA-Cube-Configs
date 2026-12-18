@@ -364,7 +364,7 @@ images:
     tag: test-afc78082
   ingestionapi:
     repository: ghcr.io/icipe-official/ingestionapi
-    tag: "test-2acf2210"
+    tag: "test-41d6fd1e"
   tileserver:
     repository: ghcr.io/icipe-official/tileserver
     tag: 070e96a5
